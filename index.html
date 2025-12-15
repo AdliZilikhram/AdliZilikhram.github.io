@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adli's 3D Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Montserrat:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="loader-spinner"></div>
+            <p>Loading 3D Experience...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">Adli<span>Zilikhram</span></a>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section (First Page) -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <!-- Left side - Text Content -->
+            <div class="text-content">
+                <div class="greeting">
+                    <h1 class="animated-text">Hi,</h1>
+                    <h1 class="animated-text">My Name Is</h1>
+                    <h1 class="name">Adli</h1>
+                </div>
+                <div class="subtitle">
+                    <h2>3D Developer & Creative Programmer</h2>
+                    <p>Creating immersive web experiences with Three.js, JavaScript, and modern web technologies.</p>
+                </div>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary scroll-down">
+                        <i class="fas fa-code"></i> View Projects
+                    </a>
+                    <a href="#contact" class="btn secondary">
+                        <i class="fas fa-paper-plane"></i> Contact Me
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/AdliZilikhram"><i class="fab fa-github"></i></a>
+                    <a href="www.linkedin.com/in/mohamad-adli-zilikhram-bin-saharudin"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://wa.me/qr/QSF5QXECLHUBF1"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://codepen.io/AdliZilikhram"><i class="fab fa-codepen"></i></a>
+                </div>
+            </div>
+
+            <!-- Right side - 3D Canvas -->
+            <div class="canvas-container">
+                <div id="threejs-canvas"></div>
+                <div class="canvas-controls">
+                    <button id="rotate-toggle" class="control-btn active">
+                        <i class="fas fa-sync-alt"></i> Auto Rotate
+                    </button>
+                    <button id="theme-toggle" class="control-btn">
+                        <i class="fas fa-moon"></i> Dark Mode
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+        
+        <!-- Background Transition Element -->
+        <div class="bg-transition"></div>
+    </section>
+
+    <!-- Projects Section (Second Page) -->
+    <section id="projects" class="projects-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">My <span>Projects</span></h2>
+                <p class="section-subtitle">Interactive 3D experiences and web applications </p>
+                <p class="section-subtitle">(Click on Icon to Slide)</p>
+            </div>
+            
+            <div class="projects-slider-container">
+                <div class="projects-slider">
+                    <div class="project-card" data-index="0">
+                        <div class="project-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <a href="https://github.com/AdliZilikhram/DICOM-Advanced-Medical-Data-Visualizer" target="_blank" class="project-link">
+                            <h3>DICOM: Advanced Medical Data Visualizer</h3>
+                            <p>An advanced DICOM Medical Visualizer and editor.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>PyQt5</span>
+                                <span>DICOM</span>
+                            </div>
+                        </a>
+                        <div class="project-ring"></div>
+                    </div>
+
+                    <div class="project-card" data-index="1">
+                        <div class="project-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <a href="https://github.com/AdliZilikhram/My-Blender" target="_blank" class="project-link">
+                            <h3>My Blender</h3>
+                            <p>The design and implementation of a computational environment for 3D editing.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>3D Graphics</span>
+                            </div>
+                        </a>
+                        <div class="project-ring"></div>
+                    </div>
+
+                    <div class="project-card" data-index="2">
+                        <div class="project-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <a href="https://github.com/AdliZilikhram/Image-Classification-and-Object-Detection" target="_blank" class="project-link">
+                            <h3>Image Classification and Object Detection</h3>
+                            <p>Early diagnosis of two critical health conditions: brain tumors and pneumonia.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>TensorFlow</span>
+                                <span>Deep Learning</span>
+                            </div>
+                        </a>
+                        <div class="project-ring"></div>
+                    </div>
+
+                    <div class="project-card" data-index="3">
+                        <div class="project-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <a href="https://github.com/AdliZilikhram/Flower-Classification" target="_blank" class="project-link">
+                            <h3>Flower Classification</h3>
+                            <p>Image classification system implemented in Python using PyQt5.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>PyQt5</span>
+                                <span>Image Processing</span>
+                            </div>
+                        </a>
+                        <div class="project-ring"></div>
+                    </div>
+
+                    <div class="project-card" data-index="4">
+                        <div class="project-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <a href="https://drive.google.com/drive/folders/1EOak576ENX3bvcqgj8UEXUsTwHUc8I-2?usp=drive_link" target="_blank" class="project-link">
+                            <h3>Little Bunny Adventure</h3>
+                            <p>Interactive game constructed using Unity Engine</p>
+                            <div class="project-tech">
+                                <span>Unity</span>
+                                <span>C#</span>
+                                <span>Game Development</span>
+                            </div>
+                        </a>
+                        <div class="project-ring"></div>
+                    </div>
+                </div>
+
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="slider-dots">
+                        <!-- Dots will be generated by JavaScript -->
+                    </div>
+                    <button class="slider-btn next-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">About <span>Me</span></h2>
+                    <p class="section-subtitle">Creative developer specializing in 3D web experiences</p>
+                </div>
+                
+                <div class="about-content">
+                    <!-- Image Container -->
+                    <div class="about-image-container">
+                        <div class="image-wrapper">
+                            <img src="images/gambar_diri.jpg" alt="Adli" class="profile-image">
+                            <div class="image-frame"></div>
+                            <div class="image-glow"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text">
+                        <h3>Bringing Ideas to Life by Equation</h3>
+                        <p>I'm a passionate student who has interest in mathematics and programming to develop a bright future. I combine analytical thinking with creative problem-solving to build immersive digital experiences.</p>
+                        
+                        <div class="skills">
+                            <h4>Technical Skills</h4>
+                            <div class="skill-tags">
+                                <span>Python</span>
+                                <span>WebGL</span>
+                                <span>JavaScript</span>
+                                <span>C</span>
+                                <span>C++</span>
+                                <span>Unity</span>
+                                <span>Lingo</span>
+                                <span>Figma</span>
+                                <span>Three.js</span>
+                                <span>HTML/CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="25">0</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="3">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="15">0</div>
+                            <div class="stat-label">Happy Clients</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="100">0</div>
+                            <div class="stat-label">Coffee Cups</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Get In <span>Touch</span></h2>
+                <p class="section-subtitle">Let's create something amazing together</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>mohamad210784@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Universiti Malaysia</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+60 17 761 0186</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>&copy; 2025 Adli. All rights reserved. | 3D Portfolio powered by Three.js</p>
+            <div class="footer-social">
+                <a href="https://github.com/AdliZilikhram"><i class="fab fa-github"></i></a>
+                <a href="www.linkedin.com/in/mohamad-adli-zilikhram-bin-saharudin"><i class="fab fa-linkedin"></i></a>
+                <a href="https://wa.me/qr/QSF5QXECLHUBF1"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://codepen.io/AdliZilikhram"><i class="fab fa-codepen"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <!-- ScrollTrigger plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
